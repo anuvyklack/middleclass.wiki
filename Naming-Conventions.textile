@@ -12,8 +12,10 @@ h2. Classes and packages
 ```lua
 MyClass = class('package.MyClass')
 MyClass.InternalClass = class('package.MyClass.InternalClass')
-Attributes, instances and constants
 ```
+
+h2. Attributes, instances and constants
+
 * Attributes begin with lowercase, and use camelCase: MyClass.attributeOne, MyClass.attributeTwo
 ** An underscore can precede the initial lowercase if the attribute is supposed to be private: MyClass._privateAttribute 
 * Variables pointing to instances of classes should start with lowercase and be camelCased: myInstance = MyClass:new()
@@ -25,13 +27,11 @@ h2. Methods
 * Methods should begin with lowercase, and use camelCase: MyClass.myMethod
 * When possible, methods should use explicit verbs: getX() instead of x()
 * Instance methods should be declared using the colons, so they have an implicit 'self' parameter: 
-
 ```lua
   function MyClass:setX(x)
     self.x = x
   end
 ```
-
 * Class methods should use dots, and an explicit 'theClass' parameter, so they are easily identifiable 
 ```lua
 function MyClass.classMethod(theClass)
