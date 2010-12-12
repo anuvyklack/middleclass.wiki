@@ -1,0 +1,29 @@
+"Metamethods":http://lua-users.org/wiki/MetamethodsTutorial can do funky stuff like allowing additions in our instances.
+
+Let's make an example with @__tostring@
+```lua
+  Point = class('Point')
+  function Point:initialize(x,y)
+    self.x = x
+    self.y = y
+  end
+  function Point:__tostring()
+    return 'Point: [' .. tostring(self.x) .. ', ' .. tostring(self.y) .. ']'
+  end
+
+  p1 = Point(100, 200)
+  p2 = Point(35, -10)
+  print(p1)
+  print(p2)
+```
+Output:
+```raw
+Point: [100, 200]
+Point: [35, -10]
+```
+The complete list of supported methods can be seen on middleclass' source code:
+```lua
+'__add', '__call', '__concat', '__div', '__le', '__lt', '__mod', '__mul', '__pow', '__sub', '__tostring', '__unm' 
+```
+
+You may notice that @__index@ is missing. If you need to use it, you will have to use the @Indexable@ mixin provided by "middleclass-extras":https://github.com/kikito/middleclass-extras
