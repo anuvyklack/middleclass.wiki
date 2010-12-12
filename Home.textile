@@ -6,10 +6,4 @@ The code is reasonably commented, so you might want to employ some time in readi
 
 This library provides:
 
-* A Root class called Object
-* Classes can be subclassed(single inheritance)
-* Instances are created with Class:new, and initialized with Class:initialize
-* There's a super facility that enables calling methods on the superclass'. This is especially useful on constructors (super.initialize)
-* The function subclassOf(Class1, Class2) returns true if Class2 is a subclass of Class1, and false otherwise
-* The function instanceOf(Class1, inst) returns true if inst is an instance of class1, and false otherwise
-* You can declare class methods and attributes
+* [[Quick Example]]
