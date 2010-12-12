@@ -5,3 +5,7 @@ If you are familiar with Object Orientation in other languages (C++, Java, Ruby 
 The code is reasonably commented, so you might want to employ some time in reading through it, in order to gain insight of Lua's amazing flexibility.
 
 * [[Quick Example]]
+* [[Naming Conventions]]
+* [[Mixins]]
+* [[Metamethods]]
+* [[Private stuff]]
