@@ -2,6 +2,7 @@ Mixins
 
 Mixins can be used for sharing methods between classes, without requiring them to inherit from the same father.
 ```lua
+  require 'middleclass'
   HasWings = { -- HasWings is a module, not a class. It can be "included" into classes
     fly = function ()
       print('flap flap flap I am a ' .. self.class.name)
