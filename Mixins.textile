@@ -1,5 +1,3 @@
-Mixins
-
 Mixins can be used for sharing methods between classes, without requiring them to inherit from the same father.
 ```lua
   require 'middleclass'
