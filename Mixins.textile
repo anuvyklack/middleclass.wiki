@@ -28,7 +28,7 @@ Mixins can be used for sharing methods between classes, without requiring them t
   bee:fly()
   bat:fly()
 ```
-output:
+Output:
 ```sh
 flap flap flap I am a Bee
 flap flap flap I am a Bat
@@ -70,7 +70,6 @@ Mixins can provide a special function called 'included'. This function will be i
   juan:drink(5)
   juan:drink(6)
 ```
-
 Output:
 ```sh
 EnglishMan drinks coffee at 5
