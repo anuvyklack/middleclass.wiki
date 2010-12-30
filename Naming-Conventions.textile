@@ -1,4 +1,4 @@
-What follows is a set of recommendations used for naming objects with MiddleClass. These are completely optional, but will be used in all the modules directly dependent on MiddleClass (such as MindState or PÄSSION)
+What follows is a set of recommendations used for naming objects with MiddleClass. These are completely optional, but will be used in all the modules directly dependent on MiddleClass (such as [[middleclass-extras | https://github.com/kikito/middleclass-extras]] or PÄSSION)
 
 h2. Classes and packages
 
