@@ -40,7 +40,7 @@ Mixins can provide a special function called 'included'. This function will be i
 ```lua
   DrinksCoffee = {
     included = function(class, coffeeTime) {
-      print(class.name ' drinks coffee at ' .. coffeeTime)
+      print(class.name .. ' drinks coffee at ' .. coffeeTime)
       class.coffeeTime = coffeeTime
     }
   }
