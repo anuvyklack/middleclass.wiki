@@ -38,12 +38,7 @@ h2. included
 
 Mixins can provide a special function called 'included'. This function will be invoked when the mixin is included on a class, allowing the programmer to do actions. Any additional parameters passed to class:include will be passed to mixin:included()
 ```lua
-  DrinksCoffee = {
-    included = function(theClass, coffeeTime)
-      print(theClass.name .. ' drinks coffee at ' .. coffeeTime)
-      theClass.coffeeTime = coffeeTime
-    end
-  }
+  DrinksCoffee = {}
 
   -- This is another valid way of declaring functions on a mixin.
   -- Note that we are using the : operator, so there's an implicit self parameter
@@ -53,6 +48,13 @@ Mixins can provide a special function called 'included'. This function will be i
     else
       print(self.name .. ': Mmm I love coffee at ' .. drinkTime)
     end
+  end
+
+  -- the included method is invoked every time DrinksCoffee is included on a class
+  -- notice that paramters can be passed around
+  function DrinksCoffee:included(theClass, coffeeTime)
+    print(theClass.name .. ' drinks coffee at ' .. coffeeTime)
+    theClass.coffeeTime = coffeeTime
   end
 
   EnglishMan = class('EnglishMan')
