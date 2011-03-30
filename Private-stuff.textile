@@ -91,7 +91,7 @@ local _secretClassMethod = function() -- self parameter out
   return( 'My name is ' .. MyClass3.name .. ' and I have a secret.' ) -- use MyClass3 directly.
 end
 
-Note that this alternative is only recommended for private class methods. Public class methods should follow the convention of adding one explicit 'class' parameter:
+-- Note that this alternative is only recommended for private class methods. Public class methods should follow the convention of adding one explicit 'class' parameter:
 MyClass3 = class('MyClass3')
 
 function MyClass3.classMethod(theClass)
