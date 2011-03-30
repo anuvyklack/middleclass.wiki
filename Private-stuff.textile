@@ -22,7 +22,7 @@ In general, the way of "really" getting hidden functions or variables consists o
 Example:
 ```lua
 -- File 'MyClass2.lua'
-require('MiddleClass.lua')
+require('middleclass.init')
 
 MyClass2 = class('MyClass2')
 
