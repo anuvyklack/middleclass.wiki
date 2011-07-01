@@ -2,7 +2,7 @@ What follows is a set of recommendations used for naming objects with MiddleClas
 
 h2. Classes and packages
 
-* Package names should be lowercased and separated by underscroes: package_name
+* Package names should be lowercased and separated by underscores: package_name
 * Class names & mixin names should begin with Uppercase, and use camelCase notation: MyClass, MyMixin
 * One exception to this rule is when classes are declared inside packages in that case, they can be declared as follows: 
 ```lua
