@@ -32,10 +32,10 @@ h2. Methods
     self.x = x
   end
 ```
-* Class methods should use dots, and an explicit 'theClass' parameter, so they are easily identifiable 
+* Class methods should use the special property 'static' for being defined:
 ```lua
-function MyClass.classMethod(theClass)
-  print('I am the ' .. theClass.name .. ' class. I am awesome')
+function MyClass.static:classMethod()
+  print('I am the ' .. self.name .. ' class. I am awesome')
 end
 ```
 * Private methods should be preceded with an underscore: @_myPrivateMethod@
