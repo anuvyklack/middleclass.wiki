@@ -12,7 +12,7 @@ This provides basic insight on what the lib is able to do.
   end
 
   AgedPerson = class('AgedPerson', Person) -- or Person:subclass('AgedPerson')
-  AgedPerson.ADULT_AGE = 18 --this is a class variable
+  AgedPerson.static.ADULT_AGE = 18 --this is a class variable
   function AgedPerson:initialize(name, age)
     Person.initialize(self, name) -- this calls the parent's constructor (Person.initialize) on self
     self.age = age
