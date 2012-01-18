@@ -26,4 +26,4 @@ The complete list of supported methods can be seen on middleclass' source code:
 '__add', '__call', '__concat', '__div', '__le', '__lt', '__mod', '__mul', '__pow', '__sub', '__tostring', '__unm' 
 ```
 
-You may notice that @__index@ is missing. If you need to use it, you will have to use the @Indexable@ mixin provided by "middleclass-extras":https://github.com/kikito/middleclass-extras
+You may notice that @__index@ is missing. That metamethod is reserved for the lib and can't be used. On middleclass 1.x there was a way around this (via a mixin) but for now I don't recommend using this metamethod with classes. You will probably be better off using a pure Lua table instead, if you need that.
