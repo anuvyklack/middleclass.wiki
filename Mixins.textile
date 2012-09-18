@@ -29,7 +29,7 @@ Mixins can be used for sharing methods between classes, without requiring them t
   bat:fly()
 ```
 Output:
-```raw
+```text
 flap flap flap I am a Bee
 flap flap flap I am a Bat
 ```
