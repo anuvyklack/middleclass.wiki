@@ -123,7 +123,7 @@ m = MyClass3:new()
 m:recurseOver(5)
 ```
 Output:
-```raw
+```
   Recursion level 5
   Recursion level 4
   Recursion level 3
@@ -184,7 +184,7 @@ stewie = MyClass4:new('stewie', 2, 'male')
 
 print(stewie:getName()) -- stewie
 stewie.name = 'ann'
-print(stewie.name()) -- ann
+print(stewie.name) -- ann
 
 print(stewie:getAge()) -- 2
 stewie.age = 14        -- this isn't really modifying the age... it is creating a new public attribute called 'age'
