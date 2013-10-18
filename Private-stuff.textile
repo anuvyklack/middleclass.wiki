@@ -4,7 +4,7 @@ h2. Underscoring
 
 The simplest one is just to precede your attributes with underscores. This is actually written on the Lua 5.1 reference, section 2.1, "Lexical conversions", as a way to say "this is here, but please don't use it".
 ```lua
-require('middleclass.init')
+local class = require('middleclass')
 MyClass = class('MyClass')
 
 function MyClass:initialize()
@@ -22,7 +22,7 @@ In general, the way of "really" getting hidden functions or variables consists o
 Example:
 ```lua
 -- File 'MyClass2.lua'
-require('middleclass.init')
+local class = require('middleclass')
 
 MyClass2 = class('MyClass2')
 
@@ -56,7 +56,7 @@ h2. Private instance methods
 It is also possible to declare private methods. The trick here is not to "include" them on the class definition. On the following example, we will not declare it on @Class3:secretMethod@; instead we'll create a local function. Since we're not using the : operator any more, we have to make the "self" parameter explicit. Also, since we have to make it local, we have to deviate from the "usual" way of declaring Lua functions (the "usual" way of declaring functions makes them global):
 ```lua
 -- File 'MyClass3.lua'
-require('middleclass.init')
+local class = require('middleclass')
 
 MyClass3 = class('MyClass3')
 
@@ -149,7 +149,7 @@ Our 'secret stash' in the following example will be called _private.
 -By the way, the following example also shows how you can do "read-only-ish attributes": you make them private, and make getters for them, but not setters.
 ```lua
 -- File 'MyClass4.lua'
-require('middleclass.init')
+local class = require('middleclass')
 
 MyClass4 = class('MyClass4')
 
@@ -208,7 +208,7 @@ There's also a way of creating private members that other classes/methods on the
 Just create an artificial scope with do ... end, and declare private members as 'local' inside that block. Only the methods inside that block will have access to them:
 ```lua
 -- File 'MyClass3.lua'
-require('middleclass.init')
+local class = require('middleclass')
 
 MyClass3 = class('MyClass3')
 
