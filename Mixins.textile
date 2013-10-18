@@ -1,6 +1,6 @@
 Mixins can be used for sharing methods between classes, without requiring them to inherit from the same father.
 ```lua
-  require 'middleclass'
+  local class = require 'middleclass'
   HasWings = { -- HasWings is a module, not a class. It can be "included" into classes
     fly = function(self)
       print('flap flap flap I am a ' .. self.class.name)
@@ -38,7 +38,7 @@ h2. included
 
 Mixins can provide a special function called 'included'. This function will be invoked when the mixin is included on a class, allowing the programmer to do actions. The only two parameters are the mixin (normally implicit) and the class.
 ```lua
-  require 'middleclass'
+  local class = require 'middleclass'
   DrinksCoffee = {}
 
   -- This is another valid way of declaring functions on a mixin.
