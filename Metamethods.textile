@@ -28,4 +28,4 @@ The complete list of supported methods can be seen on middleclass' source code:
 
 You may notice that @__index@ is missing. That metamethod is reserved for the lib and can't be used. On middleclass 1.x there was a way around this (via a mixin) but for now I don't recommend using this metamethod with classes. You will probably be better off using a pure Lua table instead, if you need that.
 
-Note about Lua 5.2: This new version of Lua adds support for 3 new metamethods `__len`, `__pairs` & `__ipairs`. These methods are now also included in middleclass. But you will need to be running Lua 5.2 (or Luajit compiled with the `DLUAJIT_ENABLE_LUA52COMPAT` flag) in order to be able to use them.
+Note about Lua 5.2: This new version of Lua adds support for 3 new metamethods @__len@, @__pairs@ & @__ipairs@. These methods are now also included in middleclass. But you will need to be running Lua 5.2 (or Luajit compiled with the @DLUAJIT_ENABLE_LUA52COMPAT@ flag) in order to be able to use them.
