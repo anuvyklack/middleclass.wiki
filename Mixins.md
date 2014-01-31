@@ -1,4 +1,5 @@
 Mixins can be used for sharing methods between classes, without requiring them to inherit from the same father.
+
 ```lua
   local class = require 'middleclass'
   HasWings = { -- HasWings is a module, not a class. It can be "included" into classes
@@ -34,7 +35,7 @@ flap flap flap I am a Bee
 flap flap flap I am a Bat
 ```
 
-h2. included
+## Included
 
 Mixins can provide a special function called 'included'. This function will be invoked when the mixin is included on a class, allowing the programmer to do actions. The only two parameters are the mixin (normally implicit) and the class.
 ```lua
