@@ -1,4 +1,4 @@
-What follows is a set of recommendations used for naming objects with MiddleClass. These are completely optional, but will be used in all the modules directly dependent on MiddleClass (such as the [Stateful](https://github.com/kikito/stateful.lua) module)
+What follows is a set of recommendations used for naming objects with MiddleClass. These are completely optional, but will be used in all the modules directly dependent on MiddleClass (such as the "Stateful":https://github.com/kikito/stateful.lua module)
 
 h2. Classes and packages
 
