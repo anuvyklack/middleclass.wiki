@@ -1,4 +1,4 @@
-What follows is a set of recommendations used for naming objects with MiddleClass. These are completely optional, but will be used in all the modules directly dependent on MiddleClass (such as [[middleclass-extras | https://github.com/kikito/middleclass-extras]] or PÄSSION)
+What follows is a set of recommendations used for naming objects with MiddleClass. These are completely optional, but will be used in all the modules directly dependent on MiddleClass (such as the [Stateful](https://github.com/kikito/stateful.lua) module)
 
 h2. Classes and packages
 
@@ -43,13 +43,13 @@ end
 h2. File names
 
 * In general, filenames will be named using semicolons and lowercase letters: my-file-name.lua
-* Folders containing a package should be called the same way as the package itself: my_package should be stored under a folder called /my-package/
-* If a file only defines a class, it should be named like the class, including lowercase/uppercase: a class named MyClass should be defined on a file named MyClass.lua
-* Same happens with Mixins: the file defining MyMixin should be called MyMixin.lua
+* Folders containing a package should be called the same way as the package itself: my_package should be stored under a folder called /my_package/
+* If a file only defines a class, it should be named like the class. It's recommended to use under_scored names instead of CamelCased names in files, even if they only contain a class: a class named `MyClass` should be defined on a file named `my_class.lua`
+* Same happens with Mixins: the file defining `MyMixin` should be called `my_mixin.lua`
 * If a class is so big it needs to be split on several files, precede all the files defining this class with the class name, followed by an underscore and an explanation of what the file defines: 
 ```lua
-  Game.lua
-  Game_MainMenu.lua
-  Game_OptionsMenu.lua
-  Game_Play.lua
+  game.lua
+  game_main_menu.lua
+  game_options_menu.lua
+  game_play.lua
 ```
