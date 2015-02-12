@@ -44,8 +44,8 @@ h2. File names
 
 * In general, filenames will be named using semicolons and lowercase letters: my-file-name.lua
 * Folders containing a package should be called the same way as the package itself: my_package should be stored under a folder called /my_package/
-* If a file only defines a class, it should be named like the class. It's recommended to use under_scored names instead of CamelCased names in files, even if they only contain a class: a class named `MyClass` should be defined on a file named `my_class.lua`
-* Same happens with Mixins: the file defining `MyMixin` should be called `my_mixin.lua`
+* If a file only defines a class, it should be named like the class. It's recommended to use under_scored names instead of CamelCased names in files, even if they only contain a class: a class named MyClass should be defined on a file named my_class.lua
+* Same happens with Mixins: the file defining MyMixin should be called my_mixin.lua
 * If a class is so big it needs to be split on several files, precede all the files defining this class with the class name, followed by an underscore and an explanation of what the file defines: 
 ```lua
   game.lua
