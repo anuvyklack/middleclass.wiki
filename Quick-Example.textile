@@ -39,3 +39,18 @@ Output:
   Hi, I'm Luke Skywalker.
   I am an adult.
 ```
+
+# Notes:
+
+The standard way to do inheritance is class('A', B). In addition to that, you can also do B:subclass('A'). Both expressions will return A (a subclass of B). A.super will return B.
+
+When you call A:new(), only A:initialize() gets called - the constructor of B is not called by default. There is no super, instead you have to use an explicit self:
+
+```lua
+function A:initialize()
+  ...
+  B.initialize(self, ...)
+  ...
+end
+```
+The same applies for non-constructor methods - there is no super keyword-like construction, so you must use explicit self calls.
