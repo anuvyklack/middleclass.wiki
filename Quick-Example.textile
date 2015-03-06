@@ -40,7 +40,7 @@ Output:
   I am an adult.
 ```
 
-# Notes:
+h1. Notes:
 
 The standard way to do inheritance is class('A', B). In addition to that, you can also do B:subclass('A'). Both expressions will return A (a subclass of B). A.super will return B.
 
