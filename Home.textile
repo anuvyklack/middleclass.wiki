@@ -9,3 +9,4 @@ The code is reasonably commented, so you might want to employ some time in readi
 * [[Mixins]]
 * [[Metamethods]]
 * [[Private stuff]]
+* [[Reference]]
