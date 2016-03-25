@@ -21,4 +21,6 @@ Output:
 Point: [100, 200]
 Point: [35, -10]
 ```
-Middleclass 4.x supports all the Lua metamethods (some of them, like `__metatable`, could give you trouble). Metamethods not supported by the Lua version being used are not supported. For example, the `__len` metamethod does not work in Lua 5.1 or LuaJIT without 5.2 compatibility.
+Middleclass 4.x supports all the Lua metamethods. There are some restrictions:
+* Overriding the `metatable` metamethod is possible, but likely will give you trouble. Do this only if you know what you are doing.
+* Metamethods not supported by the Lua version being used are not supported. For example, the `len` metamethod does not work in Lua 5.1 or LuaJIT without 5.2 compatibility.
