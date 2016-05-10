@@ -143,6 +143,7 @@ end
 
 local obj2 = MyClass:new()
 print(obj2) -- prints "This is a funky instance of class MyClass"
+```
 
 All other metamethods, including `__index` are supported, but only `__tostring` is defined by default. See the [metamethods doc](https://github.com/kikito/middleclass/wiki/Metamethods) for more information about them.
 
