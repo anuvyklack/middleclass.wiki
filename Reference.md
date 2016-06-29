@@ -85,7 +85,17 @@ print(MySubclass.super == MyClass) -- true
 ```lua
 local obj = MyClass:new()
 ```
-The ultimate purpose of a class is creating *instances* (also called *objects*). This is done with `new`. `new` is a static method which exists in all classes. It has a default implementation which creates almost-empty instances. You can modify `new`'s behavior by defining an instance method called `initialize`:
+The ultimate purpose of a class is creating *instances* (also called *objects*). This is done with `new`. `new` is a static method which exists in all classes. It has a default implementation which creates almost-empty instances.
+
+As an alternative syntax, you can instantiate members of a class with a short-cut syntax, using the class as if it was a function, skipping the `:new`:
+
+```lua
+local obj = MyClass()
+```
+
+Both options (using `new` or using the shorter version) are equivalent and produce the same result (the short version is implemented in terms of `new`, so it is marginally slower).
+
+You can modify `new`'s behavior by defining an instance method called `initialize`:
 
 ``` lua
 function MyClass:initialize(x,y)
