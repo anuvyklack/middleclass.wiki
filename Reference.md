@@ -46,6 +46,8 @@ MyClass:bar() -- prints 'this is a static method'
 ```
 Static methods (also known as "class methods") are methods which apply to the *class itself*, not its instances. They must be defined using the `static` namespace.
 
+If you see `self` in the body of a static method, take into account that `self` will point the class itself, not an instance of the class, like it happens in non-static methods.
+
 ## Creating subclasses: `subclass`, `subclassed` & `isSubclassOf`
 
 ``` lua
