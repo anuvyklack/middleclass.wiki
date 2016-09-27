@@ -2,7 +2,7 @@ Middleclass is an object-oriented library for Lua.
 
 If you are familiar with Object Orientation in other languages (C++, Java, Ruby ... ) then you will probably find this library very easy to use.
 
-The code is reasonably commented, so you might want to employ some time in reading through it, in order to gain insight of Lua's amazing flexibility.
+The code is reasonably readable, so you might want to employ some time in going through it, in order to gain insight of Lua's amazing flexibility.
 
 * [[Quick Example]]
 * [[Naming Conventions]]
