@@ -100,7 +100,7 @@ end
 ```
 This gives a bit more of flexibility when overriding public class methods on subclasses.
 
-Finally, a subtle point regarding recursive private methods. If you need to create a private method that calls himself, you will need to declare the variable first, and then (on the next line) initialize it with the function value. Otherwise the variable will not be available when the function is created
+Finally, a subtle point regarding recursive private methods. If you need to create a private method that calls itself, you will need to declare the variable first, and then (on the next line) initialize it with the function value. Otherwise the variable will not be available when the function is created.
 ```lua
 MyClass3 = class('MyClass3')
 
