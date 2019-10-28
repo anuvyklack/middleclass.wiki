@@ -58,7 +58,7 @@ In addition to using the `class('MySubclass', MyClass)` syntax, you can also use
 When a subclass is created, the static method `subclassed` is called on its parent. By default, this method does nothing. But you could override it to do something when a particular class is subclassed:
 
 ``` lua
-function MyClass.static:sublassed(other)
+function MyClass.static:subclassed(other)
   print("Created a subclass of MyClass: " .. other.name)
 end
 
