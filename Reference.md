@@ -20,7 +20,7 @@ local name = MyClass.name
 ```
 Returns the name of the class, as a string (`'MyClass'`, in this particular case).
 
-middleclass modifies the classes' metatables in several ways. One of them changes the `__tostring` metamethod, so the class name is used when trainsforming it into a string:
+middleclass modifies the classes' metatables in several ways. One of them changes the `__tostring` metamethod, so the class name is used when transforming it into a string:
 
 ``` lua
 print(MyClass) -- prints "class MyClass"
